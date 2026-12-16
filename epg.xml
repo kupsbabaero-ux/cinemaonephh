@@ -31,457 +31,751 @@
     <icon src="https://cdn1.clickthecity.com/wp-content/uploads/2020/10/21172907/a2z-logo-300x300.png"/>
     <url>https://www.clickthecity.com/tv/channels/a2z-channel-11</url>
   </channel>
-  <programme start="20261216150000 +0800" stop="20261216170000 +0800" channel="cinema-one-ph">
-    <title lang="en">My Funny Valentine</title>
-    <desc lang="en">My Funny Valentine on Cinema One PH</desc>
+  <programme start="20261217050000 +0800" stop="20261217070000 +0800" channel="cinema-one-ph">
+    <title lang="en">Mama Said Papa Said I Love You</title>
+    <desc lang="en">Mama Said Papa Said I Love You on Cinema One PH</desc>
     <category lang="en">Movie</category>
-    <episode-num system="clickthecity">5208</episode-num>
+    <episode-num system="clickthecity">17544</episode-num>
   </programme>
-  <programme start="20261216170000 +0800" stop="20261216190000 +0800" channel="cinema-one-ph">
-    <title lang="en">Momshies! Ang Soul Mo'y Akin</title>
-    <desc lang="en">Momshies! Ang Soul Mo'y Akin on Cinema One PH</desc>
+  <programme start="20261217070000 +0800" stop="20261217090000 +0800" channel="cinema-one-ph">
+    <title lang="en">Muntik na Kitang Minahal</title>
+    <desc lang="en">Muntik na Kitang Minahal on Cinema One PH</desc>
     <category lang="en">Movie</category>
-    <episode-num system="clickthecity">114994</episode-num>
+    <episode-num system="clickthecity">85244</episode-num>
   </programme>
-  <programme start="20261216190000 +0800" stop="20261216210000 +0800" channel="cinema-one-ph">
-    <title lang="en">Milan</title>
-    <desc lang="en">Milan on Cinema One PH</desc>
+  <programme start="20261217090000 +0800" stop="20261217110000 +0800" channel="cinema-one-ph">
+    <title lang="en">Way Back Home</title>
+    <desc lang="en">Way Back Home on Cinema One PH</desc>
     <category lang="en">Movie</category>
-    <episode-num system="clickthecity">24074</episode-num>
+    <episode-num system="clickthecity">74464</episode-num>
   </programme>
-  <programme start="20261216210000 +0800" stop="20261216230000 +0800" channel="cinema-one-ph">
-    <title lang="en">Everyday I Love You</title>
-    <desc lang="en">Everyday I Love You on Cinema One PH</desc>
+  <programme start="20261217110000 +0800" stop="20261217130000 +0800" channel="cinema-one-ph">
+    <title lang="en">Ang Tanging Ina</title>
+    <desc lang="en">Ang Tanging Ina on Cinema One PH</desc>
     <category lang="en">Movie</category>
-    <episode-num system="clickthecity">97720</episode-num>
+    <episode-num system="clickthecity">18951</episode-num>
   </programme>
-  <programme start="20261216230000 +0800" stop="20261217010000 +0800" channel="cinema-one-ph">
-    <title lang="en">Ang Larawan</title>
-    <desc lang="en">Ang Larawan on Cinema One PH</desc>
+  <programme start="20261217130000 +0800" stop="20261217150000 +0800" channel="cinema-one-ph">
+    <title lang="en">Mano Po</title>
+    <desc lang="en">Mano Po on Cinema One PH</desc>
     <category lang="en">Movie</category>
-    <episode-num system="clickthecity">106480</episode-num>
+    <episode-num system="clickthecity">20069</episode-num>
   </programme>
-  <programme start="20261217010000 +0800" stop="20261217030000 +0800" channel="cinema-one-ph">
-    <title lang="en">John &amp; Marsha Sa America</title>
-    <desc lang="en">John &amp; Marsha Sa America on Cinema One PH</desc>
+  <programme start="20261217150000 +0800" stop="20261217170000 +0800" channel="cinema-one-ph">
+    <title lang="en">In My Life</title>
+    <desc lang="en">In My Life on Cinema One PH</desc>
     <category lang="en">Movie</category>
-    <episode-num system="clickthecity">31510</episode-num>
+    <episode-num system="clickthecity">64349</episode-num>
   </programme>
-  <programme start="20261217030000 +0800" stop="20261217040000 +0800" channel="cinema-one-ph">
-    <title lang="en">Blue Bustamante</title>
-    <desc lang="en">Blue Bustamante on Cinema One PH</desc>
+  <programme start="20261217170000 +0800" stop="20261217190000 +0800" channel="cinema-one-ph">
+    <title lang="en">Love Me Again</title>
+    <desc lang="en">Love Me Again on Cinema One PH</desc>
     <category lang="en">Movie</category>
-    <episode-num system="clickthecity">100587</episode-num>
+    <episode-num system="clickthecity">60042</episode-num>
   </programme>
-  <programme start="20261216150000 +0800" stop="20261216160000 +0800" channel="anc-ph">
+  <programme start="20261217190000 +0800" stop="20261217210000 +0800" channel="cinema-one-ph">
+    <title lang="en">Hello, Love, Goodbye</title>
+    <desc lang="en">Hello, Love, Goodbye on Cinema One PH</desc>
+    <category lang="en">Movie</category>
+    <episode-num system="clickthecity">109731</episode-num>
+  </programme>
+  <programme start="20261217210000 +0800" stop="20261217230000 +0800" channel="cinema-one-ph">
+    <title lang="en">Magic Temple</title>
+    <desc lang="en">Magic Temple on Cinema One PH</desc>
+    <category lang="en">Movie</category>
+    <episode-num system="clickthecity">1687</episode-num>
+  </programme>
+  <programme start="20261217230000 +0800" stop="20261218010000 +0800" channel="cinema-one-ph">
+    <title lang="en">Momol Nights</title>
+    <desc lang="en">Momol Nights on Cinema One PH</desc>
+    <category lang="en">Movie</category>
+    <episode-num system="clickthecity">112614</episode-num>
+  </programme>
+  <programme start="20261218010000 +0800" stop="20261218030000 +0800" channel="cinema-one-ph">
+    <title lang="en">Basa Sa Dagat</title>
+    <desc lang="en">Basa Sa Dagat on Cinema One PH</desc>
+    <category lang="en">Movie</category>
+    <episode-num system="clickthecity">12289</episode-num>
+  </programme>
+  <programme start="20261218030000 +0800" stop="20261218040000 +0800" channel="cinema-one-ph">
+    <title lang="en">Here Comes The Bride</title>
+    <desc lang="en">Here Comes The Bride on Cinema One PH</desc>
+    <category lang="en">Movie</category>
+    <episode-num system="clickthecity">15022</episode-num>
+  </programme>
+  <programme start="20261217060000 +0800" stop="20261217070000 +0800" channel="anc-ph">
     <title lang="en">Business Roadshow</title>
     <desc lang="en">Business Roadshow on ANC PH</desc>
     <category lang="en">News</category>
     <episode-num system="clickthecity">116875</episode-num>
   </programme>
-  <programme start="20261216160000 +0800" stop="20261216163000 +0800" channel="anc-ph">
-    <title lang="en">LSS: The Martin Nievera Show</title>
-    <desc lang="en">LSS: The Martin Nievera Show on ANC PH</desc>
+  <programme start="20261217070000 +0800" stop="20261217073000 +0800" channel="anc-ph">
+    <title lang="en">ANC Rundown</title>
+    <desc lang="en">ANC Rundown on ANC PH</desc>
     <category lang="en">News</category>
-    <episode-num system="clickthecity">108574</episode-num>
+    <episode-num system="clickthecity">108576</episode-num>
   </programme>
-  <programme start="20261216163000 +0800" stop="20261216170000 +0800" channel="anc-ph">
-    <title lang="en">Arts.21</title>
-    <desc lang="en">Arts.21 on ANC PH</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">116872</episode-num>
-  </programme>
-  <programme start="20261216170000 +0800" stop="20261216180000 +0800" channel="anc-ph">
-    <title lang="en">Top Story</title>
-    <desc lang="en">Top Story on ANC PH</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">71245</episode-num>
-  </programme>
-  <programme start="20261216180000 +0800" stop="20261216183000 +0800" channel="anc-ph">
-    <title lang="en">Cityscape</title>
-    <desc lang="en">Cityscape on ANC PH</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">71246</episode-num>
-  </programme>
-  <programme start="20261216183000 +0800" stop="20261216200000 +0800" channel="anc-ph">
-    <title lang="en">TV Patrol</title>
-    <desc lang="en">TV Patrol on ANC PH</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">32</episode-num>
-  </programme>
-  <programme start="20261216200000 +0800" stop="20261216203000 +0800" channel="anc-ph">
+  <programme start="20261217073000 +0800" stop="20261217080000 +0800" channel="anc-ph">
     <title lang="en">Business Outlook</title>
     <desc lang="en">Business Outlook on ANC PH</desc>
     <category lang="en">News</category>
     <episode-num system="clickthecity">116876</episode-num>
   </programme>
-  <programme start="20261216203000 +0800" stop="20261216210000 +0800" channel="anc-ph">
-    <title lang="en">On Cue</title>
-    <desc lang="en">On Cue on ANC PH</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">115010</episode-num>
-  </programme>
-  <programme start="20261216210000 +0800" stop="20261216213000 +0800" channel="anc-ph">
-    <title lang="en">The World Tonight</title>
-    <desc lang="en">The World Tonight on ANC PH</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">71228</episode-num>
-  </programme>
-  <programme start="20261216213000 +0800" stop="20261216220000 +0800" channel="anc-ph">
-    <title lang="en">At The Moment</title>
-    <desc lang="en">At The Moment on ANC PH</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">116870</episode-num>
-  </programme>
-  <programme start="20261216220000 +0800" stop="20261216223000 +0800" channel="anc-ph">
-    <title lang="en">In Good Shape</title>
-    <desc lang="en">In Good Shape on ANC PH</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">50263</episode-num>
-  </programme>
-  <programme start="20261216223000 +0800" stop="20261216230000 +0800" channel="anc-ph">
-    <title lang="en">Local Legends</title>
-    <desc lang="en">Local Legends on ANC PH</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">107772</episode-num>
-  </programme>
-  <programme start="20261216230000 +0800" stop="20261217000000 +0800" channel="anc-ph">
-    <title lang="en">Foodprints</title>
-    <desc lang="en">Foodprints on ANC PH</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">82472</episode-num>
-  </programme>
-  <programme start="20261217000000 +0800" stop="20261217003000 +0800" channel="anc-ph">
-    <title lang="en">The World Tonight</title>
-    <desc lang="en">The World Tonight on ANC PH</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">71228</episode-num>
-  </programme>
-  <programme start="20261217003000 +0800" stop="20261217010000 +0800" channel="anc-ph">
-    <title lang="en">On Cue</title>
-    <desc lang="en">On Cue on ANC PH</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">115010</episode-num>
-  </programme>
-  <programme start="20261217010000 +0800" stop="20261217020000 +0800" channel="anc-ph">
+  <programme start="20261217080000 +0800" stop="20261217090000 +0800" channel="anc-ph">
     <title lang="en">Headstart with Karen Davila</title>
     <desc lang="en">Headstart with Karen Davila on ANC PH</desc>
     <category lang="en">News</category>
     <episode-num system="clickthecity">71239</episode-num>
   </programme>
-  <programme start="20261217020000 +0800" stop="20261217023000 +0800" channel="anc-ph">
-    <title lang="en">Dwellings</title>
-    <desc lang="en">Dwellings on ANC PH</desc>
+  <programme start="20261217090000 +0800" stop="20261217100000 +0800" channel="anc-ph">
+    <title lang="en">Market Edge</title>
+    <desc lang="en">Market Edge on ANC PH</desc>
     <category lang="en">News</category>
-    <episode-num system="clickthecity">116871</episode-num>
+    <episode-num system="clickthecity">95402</episode-num>
   </programme>
-  <programme start="20261217023000 +0800" stop="20261217030000 +0800" channel="anc-ph">
-    <title lang="en">Beyond The Exchange</title>
-    <desc lang="en">Beyond The Exchange on ANC PH</desc>
+  <programme start="20261217100000 +0800" stop="20261217103000 +0800" channel="anc-ph">
+    <title lang="en">#NoFilter</title>
+    <desc lang="en">#NoFilter on ANC PH</desc>
     <category lang="en">News</category>
-    <episode-num system="clickthecity">117905</episode-num>
+    <episode-num system="clickthecity">96578</episode-num>
   </programme>
-  <programme start="20261217030000 +0800" stop="20261217033000 +0800" channel="anc-ph">
-    <title lang="en">LSS: The Martin Nievera Show</title>
-    <desc lang="en">LSS: The Martin Nievera Show on ANC PH</desc>
+  <programme start="20261217103000 +0800" stop="20261217110000 +0800" channel="anc-ph">
+    <title lang="en">Hot Copy on Headstart with Karen Davila</title>
+    <desc lang="en">Hot Copy on Headstart with Karen Davila on ANC PH</desc>
     <category lang="en">News</category>
-    <episode-num system="clickthecity">108574</episode-num>
+    <episode-num system="clickthecity">71260</episode-num>
   </programme>
-  <programme start="20261217033000 +0800" stop="20261217040000 +0800" channel="anc-ph">
-    <title lang="en">G Diaries: Stronger Together</title>
-    <desc lang="en">G Diaries: Stronger Together on ANC PH</desc>
+  <programme start="20261217110000 +0800" stop="20261217113000 +0800" channel="anc-ph">
+    <title lang="en">Tomorrow Today</title>
+    <desc lang="en">Tomorrow Today on ANC PH</desc>
     <category lang="en">News</category>
-    <episode-num system="clickthecity">55057</episode-num>
+    <episode-num system="clickthecity">17900</episode-num>
   </programme>
-  <programme start="20261217040000 +0800" stop="20261217043000 +0800" channel="anc-ph">
+  <programme start="20261217113000 +0800" stop="20261217120000 +0800" channel="anc-ph">
+    <title lang="en">Tao Po!</title>
+    <desc lang="en">Tao Po! on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116451</episode-num>
+  </programme>
+  <programme start="20261217120000 +0800" stop="20261217130000 +0800" channel="anc-ph">
+    <title lang="en">Dateline Philippines</title>
+    <desc lang="en">Dateline Philippines on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71242</episode-num>
+  </programme>
+  <programme start="20261217130000 +0800" stop="20261217133000 +0800" channel="anc-ph">
+    <title lang="en">On Cue</title>
+    <desc lang="en">On Cue on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">115010</episode-num>
+  </programme>
+  <programme start="20261217133000 +0800" stop="20261217140000 +0800" channel="anc-ph">
+    <title lang="en">Ride: Fei Originals</title>
+    <desc lang="en">Ride: Fei Originals on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116874</episode-num>
+  </programme>
+  <programme start="20261217140000 +0800" stop="20261217143000 +0800" channel="anc-ph">
+    <title lang="en">Global 3000</title>
+    <desc lang="en">Global 3000 on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">50264</episode-num>
+  </programme>
+  <programme start="20261217143000 +0800" stop="20261217150000 +0800" channel="anc-ph">
+    <title lang="en">At The Moment</title>
+    <desc lang="en">At The Moment on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116870</episode-num>
+  </programme>
+  <programme start="20261217150000 +0800" stop="20261217160000 +0800" channel="anc-ph">
+    <title lang="en">Business Roadshow</title>
+    <desc lang="en">Business Roadshow on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116875</episode-num>
+  </programme>
+  <programme start="20261217160000 +0800" stop="20261217163000 +0800" channel="anc-ph">
+    <title lang="en">Executive Class</title>
+    <desc lang="en">Executive Class on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71257</episode-num>
+  </programme>
+  <programme start="20261217163000 +0800" stop="20261217170000 +0800" channel="anc-ph">
+    <title lang="en">Made in Germany</title>
+    <desc lang="en">Made in Germany on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">117387</episode-num>
+  </programme>
+  <programme start="20261217170000 +0800" stop="20261217180000 +0800" channel="anc-ph">
+    <title lang="en">Top Story</title>
+    <desc lang="en">Top Story on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71245</episode-num>
+  </programme>
+  <programme start="20261217180000 +0800" stop="20261217183000 +0800" channel="anc-ph">
+    <title lang="en">Rev</title>
+    <desc lang="en">Rev on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">104291</episode-num>
+  </programme>
+  <programme start="20261217183000 +0800" stop="20261217200000 +0800" channel="anc-ph">
+    <title lang="en">TV Patrol</title>
+    <desc lang="en">TV Patrol on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">32</episode-num>
+  </programme>
+  <programme start="20261217200000 +0800" stop="20261217203000 +0800" channel="anc-ph">
+    <title lang="en">Business Outlook</title>
+    <desc lang="en">Business Outlook on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116876</episode-num>
+  </programme>
+  <programme start="20261217203000 +0800" stop="20261217210000 +0800" channel="anc-ph">
+    <title lang="en">Dayaw</title>
+    <desc lang="en">Dayaw on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">95404</episode-num>
+  </programme>
+  <programme start="20261217210000 +0800" stop="20261217213000 +0800" channel="anc-ph">
+    <title lang="en">The World Tonight</title>
+    <desc lang="en">The World Tonight on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71228</episode-num>
+  </programme>
+  <programme start="20261217213000 +0800" stop="20261217220000 +0800" channel="anc-ph">
+    <title lang="en">Rev</title>
+    <desc lang="en">Rev on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">104291</episode-num>
+  </programme>
+  <programme start="20261217220000 +0800" stop="20261217223000 +0800" channel="anc-ph">
+    <title lang="en">Arts.21</title>
+    <desc lang="en">Arts.21 on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116872</episode-num>
+  </programme>
+  <programme start="20261217223000 +0800" stop="20261217230000 +0800" channel="anc-ph">
+    <title lang="en">My Puhunan Kaya Mo!</title>
+    <desc lang="en">My Puhunan Kaya Mo! on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116538</episode-num>
+  </programme>
+  <programme start="20261217230000 +0800" stop="20261217233000 +0800" channel="anc-ph">
+    <title lang="en">Executive Class</title>
+    <desc lang="en">Executive Class on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71257</episode-num>
+  </programme>
+  <programme start="20261217233000 +0800" stop="20261218000000 +0800" channel="anc-ph">
+    <title lang="en">Asian Air Safari</title>
+    <desc lang="en">Asian Air Safari on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71248</episode-num>
+  </programme>
+  <programme start="20261218000000 +0800" stop="20261218003000 +0800" channel="anc-ph">
+    <title lang="en">The World Tonight</title>
+    <desc lang="en">The World Tonight on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71228</episode-num>
+  </programme>
+  <programme start="20261218003000 +0800" stop="20261218010000 +0800" channel="anc-ph">
+    <title lang="en">Women of Style</title>
+    <desc lang="en">Women of Style on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">105617</episode-num>
+  </programme>
+  <programme start="20261218010000 +0800" stop="20261218020000 +0800" channel="anc-ph">
+    <title lang="en">Headstart with Karen Davila</title>
+    <desc lang="en">Headstart with Karen Davila on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71239</episode-num>
+  </programme>
+  <programme start="20261218020000 +0800" stop="20261218023000 +0800" channel="anc-ph">
+    <title lang="en">#NoFilter</title>
+    <desc lang="en">#NoFilter on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">96578</episode-num>
+  </programme>
+  <programme start="20261218023000 +0800" stop="20261218030000 +0800" channel="anc-ph">
     <title lang="en">My Italy with Margarita</title>
     <desc lang="en">My Italy with Margarita on ANC PH</desc>
     <category lang="en">News</category>
     <episode-num system="clickthecity">109035</episode-num>
   </programme>
-  <programme start="20261217043000 +0800" stop="20261217053000 +0800" channel="anc-ph">
-    <title lang="en">In Good Shape</title>
-    <desc lang="en">In Good Shape on ANC PH</desc>
+  <programme start="20261218030000 +0800" stop="20261218033000 +0800" channel="anc-ph">
+    <title lang="en">At The Moment</title>
+    <desc lang="en">At The Moment on ANC PH</desc>
     <category lang="en">News</category>
-    <episode-num system="clickthecity">50263</episode-num>
+    <episode-num system="clickthecity">116870</episode-num>
   </programme>
-  <programme start="20261216150000 +0800" stop="20261216160000 +0800" channel="anc-global">
+  <programme start="20261218033000 +0800" stop="20261218040000 +0800" channel="anc-ph">
+    <title lang="en">Casa Daza</title>
+    <desc lang="en">Casa Daza on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">100981</episode-num>
+  </programme>
+  <programme start="20261218040000 +0800" stop="20261218043000 +0800" channel="anc-ph">
+    <title lang="en">Dwellings</title>
+    <desc lang="en">Dwellings on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116871</episode-num>
+  </programme>
+  <programme start="20261218043000 +0800" stop="20261218053000 +0800" channel="anc-ph">
+    <title lang="en">Arts.21</title>
+    <desc lang="en">Arts.21 on ANC PH</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116872</episode-num>
+  </programme>
+  <programme start="20261217060000 +0800" stop="20261217070000 +0800" channel="anc-global">
     <title lang="en">Business Roadshow</title>
     <desc lang="en">Business Roadshow on ANC Global</desc>
     <category lang="en">News</category>
     <episode-num system="clickthecity">116875</episode-num>
   </programme>
-  <programme start="20261216160000 +0800" stop="20261216163000 +0800" channel="anc-global">
-    <title lang="en">LSS: The Martin Nievera Show</title>
-    <desc lang="en">LSS: The Martin Nievera Show on ANC Global</desc>
+  <programme start="20261217070000 +0800" stop="20261217073000 +0800" channel="anc-global">
+    <title lang="en">ANC Rundown</title>
+    <desc lang="en">ANC Rundown on ANC Global</desc>
     <category lang="en">News</category>
-    <episode-num system="clickthecity">108574</episode-num>
+    <episode-num system="clickthecity">108576</episode-num>
   </programme>
-  <programme start="20261216163000 +0800" stop="20261216170000 +0800" channel="anc-global">
-    <title lang="en">Arts.21</title>
-    <desc lang="en">Arts.21 on ANC Global</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">116872</episode-num>
-  </programme>
-  <programme start="20261216170000 +0800" stop="20261216180000 +0800" channel="anc-global">
-    <title lang="en">Top Story</title>
-    <desc lang="en">Top Story on ANC Global</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">71245</episode-num>
-  </programme>
-  <programme start="20261216180000 +0800" stop="20261216183000 +0800" channel="anc-global">
-    <title lang="en">Cityscape</title>
-    <desc lang="en">Cityscape on ANC Global</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">71246</episode-num>
-  </programme>
-  <programme start="20261216183000 +0800" stop="20261216200000 +0800" channel="anc-global">
-    <title lang="en">TV Patrol</title>
-    <desc lang="en">TV Patrol on ANC Global</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">32</episode-num>
-  </programme>
-  <programme start="20261216200000 +0800" stop="20261216203000 +0800" channel="anc-global">
+  <programme start="20261217073000 +0800" stop="20261217080000 +0800" channel="anc-global">
     <title lang="en">Business Outlook</title>
     <desc lang="en">Business Outlook on ANC Global</desc>
     <category lang="en">News</category>
     <episode-num system="clickthecity">116876</episode-num>
   </programme>
-  <programme start="20261216203000 +0800" stop="20261216210000 +0800" channel="anc-global">
-    <title lang="en">On Cue</title>
-    <desc lang="en">On Cue on ANC Global</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">115010</episode-num>
-  </programme>
-  <programme start="20261216210000 +0800" stop="20261216213000 +0800" channel="anc-global">
-    <title lang="en">The World Tonight</title>
-    <desc lang="en">The World Tonight on ANC Global</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">71228</episode-num>
-  </programme>
-  <programme start="20261216213000 +0800" stop="20261216220000 +0800" channel="anc-global">
-    <title lang="en">At The Moment</title>
-    <desc lang="en">At The Moment on ANC Global</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">116870</episode-num>
-  </programme>
-  <programme start="20261216220000 +0800" stop="20261216223000 +0800" channel="anc-global">
-    <title lang="en">In Good Shape</title>
-    <desc lang="en">In Good Shape on ANC Global</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">50263</episode-num>
-  </programme>
-  <programme start="20261216223000 +0800" stop="20261216230000 +0800" channel="anc-global">
-    <title lang="en">Local Legends</title>
-    <desc lang="en">Local Legends on ANC Global</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">107772</episode-num>
-  </programme>
-  <programme start="20261216230000 +0800" stop="20261217000000 +0800" channel="anc-global">
-    <title lang="en">Foodprints</title>
-    <desc lang="en">Foodprints on ANC Global</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">82472</episode-num>
-  </programme>
-  <programme start="20261217000000 +0800" stop="20261217003000 +0800" channel="anc-global">
-    <title lang="en">The World Tonight</title>
-    <desc lang="en">The World Tonight on ANC Global</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">71228</episode-num>
-  </programme>
-  <programme start="20261217003000 +0800" stop="20261217010000 +0800" channel="anc-global">
-    <title lang="en">On Cue</title>
-    <desc lang="en">On Cue on ANC Global</desc>
-    <category lang="en">News</category>
-    <episode-num system="clickthecity">115010</episode-num>
-  </programme>
-  <programme start="20261217010000 +0800" stop="20261217020000 +0800" channel="anc-global">
+  <programme start="20261217080000 +0800" stop="20261217090000 +0800" channel="anc-global">
     <title lang="en">Headstart with Karen Davila</title>
     <desc lang="en">Headstart with Karen Davila on ANC Global</desc>
     <category lang="en">News</category>
     <episode-num system="clickthecity">71239</episode-num>
   </programme>
-  <programme start="20261217020000 +0800" stop="20261217023000 +0800" channel="anc-global">
-    <title lang="en">Dwellings</title>
-    <desc lang="en">Dwellings on ANC Global</desc>
+  <programme start="20261217090000 +0800" stop="20261217100000 +0800" channel="anc-global">
+    <title lang="en">Market Edge</title>
+    <desc lang="en">Market Edge on ANC Global</desc>
     <category lang="en">News</category>
-    <episode-num system="clickthecity">116871</episode-num>
+    <episode-num system="clickthecity">95402</episode-num>
   </programme>
-  <programme start="20261217023000 +0800" stop="20261217030000 +0800" channel="anc-global">
-    <title lang="en">Beyond The Exchange</title>
-    <desc lang="en">Beyond The Exchange on ANC Global</desc>
+  <programme start="20261217100000 +0800" stop="20261217103000 +0800" channel="anc-global">
+    <title lang="en">#NoFilter</title>
+    <desc lang="en">#NoFilter on ANC Global</desc>
     <category lang="en">News</category>
-    <episode-num system="clickthecity">117905</episode-num>
+    <episode-num system="clickthecity">96578</episode-num>
   </programme>
-  <programme start="20261217030000 +0800" stop="20261217033000 +0800" channel="anc-global">
-    <title lang="en">LSS: The Martin Nievera Show</title>
-    <desc lang="en">LSS: The Martin Nievera Show on ANC Global</desc>
+  <programme start="20261217103000 +0800" stop="20261217110000 +0800" channel="anc-global">
+    <title lang="en">Hot Copy on Headstart with Karen Davila</title>
+    <desc lang="en">Hot Copy on Headstart with Karen Davila on ANC Global</desc>
     <category lang="en">News</category>
-    <episode-num system="clickthecity">108574</episode-num>
+    <episode-num system="clickthecity">71260</episode-num>
   </programme>
-  <programme start="20261217033000 +0800" stop="20261217040000 +0800" channel="anc-global">
-    <title lang="en">G Diaries: Stronger Together</title>
-    <desc lang="en">G Diaries: Stronger Together on ANC Global</desc>
+  <programme start="20261217110000 +0800" stop="20261217113000 +0800" channel="anc-global">
+    <title lang="en">Tomorrow Today</title>
+    <desc lang="en">Tomorrow Today on ANC Global</desc>
     <category lang="en">News</category>
-    <episode-num system="clickthecity">55057</episode-num>
+    <episode-num system="clickthecity">17900</episode-num>
   </programme>
-  <programme start="20261217040000 +0800" stop="20261217043000 +0800" channel="anc-global">
+  <programme start="20261217113000 +0800" stop="20261217120000 +0800" channel="anc-global">
+    <title lang="en">Tao Po!</title>
+    <desc lang="en">Tao Po! on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116451</episode-num>
+  </programme>
+  <programme start="20261217120000 +0800" stop="20261217130000 +0800" channel="anc-global">
+    <title lang="en">Dateline Philippines</title>
+    <desc lang="en">Dateline Philippines on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71242</episode-num>
+  </programme>
+  <programme start="20261217130000 +0800" stop="20261217133000 +0800" channel="anc-global">
+    <title lang="en">On Cue</title>
+    <desc lang="en">On Cue on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">115010</episode-num>
+  </programme>
+  <programme start="20261217133000 +0800" stop="20261217140000 +0800" channel="anc-global">
+    <title lang="en">Ride: Fei Originals</title>
+    <desc lang="en">Ride: Fei Originals on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116874</episode-num>
+  </programme>
+  <programme start="20261217140000 +0800" stop="20261217143000 +0800" channel="anc-global">
+    <title lang="en">Global 3000</title>
+    <desc lang="en">Global 3000 on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">50264</episode-num>
+  </programme>
+  <programme start="20261217143000 +0800" stop="20261217150000 +0800" channel="anc-global">
+    <title lang="en">At The Moment</title>
+    <desc lang="en">At The Moment on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116870</episode-num>
+  </programme>
+  <programme start="20261217150000 +0800" stop="20261217160000 +0800" channel="anc-global">
+    <title lang="en">Business Roadshow</title>
+    <desc lang="en">Business Roadshow on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116875</episode-num>
+  </programme>
+  <programme start="20261217160000 +0800" stop="20261217163000 +0800" channel="anc-global">
+    <title lang="en">Executive Class</title>
+    <desc lang="en">Executive Class on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71257</episode-num>
+  </programme>
+  <programme start="20261217163000 +0800" stop="20261217170000 +0800" channel="anc-global">
+    <title lang="en">Made in Germany</title>
+    <desc lang="en">Made in Germany on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">117387</episode-num>
+  </programme>
+  <programme start="20261217170000 +0800" stop="20261217180000 +0800" channel="anc-global">
+    <title lang="en">Top Story</title>
+    <desc lang="en">Top Story on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71245</episode-num>
+  </programme>
+  <programme start="20261217180000 +0800" stop="20261217183000 +0800" channel="anc-global">
+    <title lang="en">Rev</title>
+    <desc lang="en">Rev on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">104291</episode-num>
+  </programme>
+  <programme start="20261217183000 +0800" stop="20261217200000 +0800" channel="anc-global">
+    <title lang="en">TV Patrol</title>
+    <desc lang="en">TV Patrol on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">32</episode-num>
+  </programme>
+  <programme start="20261217200000 +0800" stop="20261217203000 +0800" channel="anc-global">
+    <title lang="en">Business Outlook</title>
+    <desc lang="en">Business Outlook on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116876</episode-num>
+  </programme>
+  <programme start="20261217203000 +0800" stop="20261217210000 +0800" channel="anc-global">
+    <title lang="en">Dayaw</title>
+    <desc lang="en">Dayaw on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">95404</episode-num>
+  </programme>
+  <programme start="20261217210000 +0800" stop="20261217213000 +0800" channel="anc-global">
+    <title lang="en">The World Tonight</title>
+    <desc lang="en">The World Tonight on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71228</episode-num>
+  </programme>
+  <programme start="20261217213000 +0800" stop="20261217220000 +0800" channel="anc-global">
+    <title lang="en">Rev</title>
+    <desc lang="en">Rev on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">104291</episode-num>
+  </programme>
+  <programme start="20261217220000 +0800" stop="20261217223000 +0800" channel="anc-global">
+    <title lang="en">Arts.21</title>
+    <desc lang="en">Arts.21 on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116872</episode-num>
+  </programme>
+  <programme start="20261217223000 +0800" stop="20261217230000 +0800" channel="anc-global">
+    <title lang="en">My Puhunan Kaya Mo!</title>
+    <desc lang="en">My Puhunan Kaya Mo! on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116538</episode-num>
+  </programme>
+  <programme start="20261217230000 +0800" stop="20261217233000 +0800" channel="anc-global">
+    <title lang="en">Executive Class</title>
+    <desc lang="en">Executive Class on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71257</episode-num>
+  </programme>
+  <programme start="20261217233000 +0800" stop="20261218000000 +0800" channel="anc-global">
+    <title lang="en">Asian Air Safari</title>
+    <desc lang="en">Asian Air Safari on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71248</episode-num>
+  </programme>
+  <programme start="20261218000000 +0800" stop="20261218003000 +0800" channel="anc-global">
+    <title lang="en">The World Tonight</title>
+    <desc lang="en">The World Tonight on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71228</episode-num>
+  </programme>
+  <programme start="20261218003000 +0800" stop="20261218010000 +0800" channel="anc-global">
+    <title lang="en">Women of Style</title>
+    <desc lang="en">Women of Style on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">105617</episode-num>
+  </programme>
+  <programme start="20261218010000 +0800" stop="20261218020000 +0800" channel="anc-global">
+    <title lang="en">Headstart with Karen Davila</title>
+    <desc lang="en">Headstart with Karen Davila on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">71239</episode-num>
+  </programme>
+  <programme start="20261218020000 +0800" stop="20261218023000 +0800" channel="anc-global">
+    <title lang="en">#NoFilter</title>
+    <desc lang="en">#NoFilter on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">96578</episode-num>
+  </programme>
+  <programme start="20261218023000 +0800" stop="20261218030000 +0800" channel="anc-global">
     <title lang="en">My Italy with Margarita</title>
     <desc lang="en">My Italy with Margarita on ANC Global</desc>
     <category lang="en">News</category>
     <episode-num system="clickthecity">109035</episode-num>
   </programme>
-  <programme start="20261217043000 +0800" stop="20261217053000 +0800" channel="anc-global">
-    <title lang="en">In Good Shape</title>
-    <desc lang="en">In Good Shape on ANC Global</desc>
+  <programme start="20261218030000 +0800" stop="20261218033000 +0800" channel="anc-global">
+    <title lang="en">At The Moment</title>
+    <desc lang="en">At The Moment on ANC Global</desc>
     <category lang="en">News</category>
-    <episode-num system="clickthecity">50263</episode-num>
+    <episode-num system="clickthecity">116870</episode-num>
   </programme>
-  <programme start="20261216151500 +0800" stop="20261216160000 +0800" channel="tv5-ph">
+  <programme start="20261218033000 +0800" stop="20261218040000 +0800" channel="anc-global">
+    <title lang="en">Casa Daza</title>
+    <desc lang="en">Casa Daza on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">100981</episode-num>
+  </programme>
+  <programme start="20261218040000 +0800" stop="20261218043000 +0800" channel="anc-global">
+    <title lang="en">Dwellings</title>
+    <desc lang="en">Dwellings on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116871</episode-num>
+  </programme>
+  <programme start="20261218043000 +0800" stop="20261218053000 +0800" channel="anc-global">
+    <title lang="en">Arts.21</title>
+    <desc lang="en">Arts.21 on ANC Global</desc>
+    <category lang="en">News</category>
+    <episode-num system="clickthecity">116872</episode-num>
+  </programme>
+  <programme start="20261217053000 +0800" stop="20261217080000 +0800" channel="tv5-ph">
+    <title lang="en">Frontline Sa Umaga</title>
+    <desc lang="en">Frontline Sa Umaga on TV5</desc>
+    <category lang="en">General</category>
+    <episode-num system="clickthecity">35138</episode-num>
+  </programme>
+  <programme start="20261217080000 +0800" stop="20261217083000 +0800" channel="tv5-ph">
+    <title lang="en">Chibi Maruko Chan</title>
+    <desc lang="en">Chibi Maruko Chan on TV5</desc>
+    <category lang="en">General</category>
+    <episode-num system="clickthecity">103579</episode-num>
+  </programme>
+  <programme start="20261217083000 +0800" stop="20261217103000 +0800" channel="tv5-ph">
+    <title lang="en">Blockbuster Sa Umaga</title>
+    <desc lang="en">Blockbuster Sa Umaga on TV5</desc>
+    <category lang="en">General</category>
+    <episode-num system="clickthecity">118489</episode-num>
+  </programme>
+  <programme start="20261217103000 +0800" stop="20261217110000 +0800" channel="tv5-ph">
+    <title lang="en">Frontline Express Live</title>
+    <desc lang="en">Frontline Express Live on TV5</desc>
+    <category lang="en">General</category>
+    <episode-num system="clickthecity">117003</episode-num>
+  </programme>
+  <programme start="20261217110000 +0800" stop="20261217120000 +0800" channel="tv5-ph">
+    <title lang="en">Gandang Mornings with Ate Koring</title>
+    <desc lang="en">Gandang Mornings with Ate Koring on TV5</desc>
+    <category lang="en">General</category>
+    <episode-num system="clickthecity">62934</episode-num>
+  </programme>
+  <programme start="20261217120000 +0800" stop="20261217143000 +0800" channel="tv5-ph">
+    <title lang="en">Eat Bulaga</title>
+    <desc lang="en">Eat Bulaga on TV5</desc>
+    <category lang="en">General</category>
+    <episode-num system="clickthecity">58</episode-num>
+  </programme>
+  <programme start="20261217143000 +0800" stop="20261217151500 +0800" channel="tv5-ph">
+    <title lang="en">Mommy Guard</title>
+    <desc lang="en">Mommy Guard on TV5</desc>
+    <category lang="en">General</category>
+    <episode-num system="clickthecity">118680</episode-num>
+  </programme>
+  <programme start="20261217151500 +0800" stop="20261217160000 +0800" channel="tv5-ph">
     <title lang="en">Frontline Express PM</title>
     <desc lang="en">Frontline Express PM on TV5</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">118590</episode-num>
   </programme>
-  <programme start="20261216160000 +0800" stop="20261216164500 +0800" channel="tv5-ph">
+  <programme start="20261217160000 +0800" stop="20261217164500 +0800" channel="tv5-ph">
     <title lang="en">Suntok Sa Buwan</title>
     <desc lang="en">Suntok Sa Buwan on TV5</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">115549</episode-num>
   </programme>
-  <programme start="20261216164500 +0800" stop="20261216173000 +0800" channel="tv5-ph">
+  <programme start="20261217164500 +0800" stop="20261217173000 +0800" channel="tv5-ph">
     <title lang="en">Knight Rider</title>
     <desc lang="en">Knight Rider on TV5</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">52678</episode-num>
   </programme>
-  <programme start="20261216173000 +0800" stop="20261216180000 +0800" channel="tv5-ph">
+  <programme start="20261217173000 +0800" stop="20261217180000 +0800" channel="tv5-ph">
     <title lang="en">Felina: Prinsesa Ng Mga Pusa</title>
     <desc lang="en">Felina: Prinsesa Ng Mga Pusa on TV5</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">72598</episode-num>
   </programme>
-  <programme start="20261216180000 +0800" stop="20261216183000 +0800" channel="tv5-ph">
+  <programme start="20261217180000 +0800" stop="20261217183000 +0800" channel="tv5-ph">
     <title lang="en">Frontline Pilipinas: Una Sa Lahat</title>
     <desc lang="en">Frontline Pilipinas: Una Sa Lahat on TV5</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">117712</episode-num>
   </programme>
-  <programme start="20261216183000 +0800" stop="20261216200000 +0800" channel="tv5-ph">
+  <programme start="20261217183000 +0800" stop="20261217200000 +0800" channel="tv5-ph">
     <title lang="en">Frontline Pilipinas</title>
     <desc lang="en">Frontline Pilipinas on TV5</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">111380</episode-num>
   </programme>
-  <programme start="20261216200000 +0800" stop="20261216204500 +0800" channel="tv5-ph">
+  <programme start="20261217200000 +0800" stop="20261217204500 +0800" channel="tv5-ph">
     <title lang="en">Sigabo</title>
     <desc lang="en">Sigabo on TV5</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">118475</episode-num>
   </programme>
-  <programme start="20261216204500 +0800" stop="20261216213000 +0800" channel="tv5-ph">
+  <programme start="20261217204500 +0800" stop="20261217213000 +0800" channel="tv5-ph">
     <title lang="en">The Loyalty Game: Level Up</title>
     <desc lang="en">The Loyalty Game: Level Up on TV5</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">116857</episode-num>
   </programme>
-  <programme start="20261216213000 +0800" stop="20261216221500 +0800" channel="tv5-ph">
+  <programme start="20261217213000 +0800" stop="20261217221500 +0800" channel="tv5-ph">
     <title lang="en">Love at First Spike</title>
     <desc lang="en">Love at First Spike on TV5</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">118720</episode-num>
   </programme>
-  <programme start="20261216221500 +0800" stop="20261216224500 +0800" channel="tv5-ph">
+  <programme start="20261217221500 +0800" stop="20261217224500 +0800" channel="tv5-ph">
     <title lang="en">Frontline Tonight</title>
     <desc lang="en">Frontline Tonight on TV5</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">114228</episode-num>
   </programme>
-  <programme start="20261216224500 +0800" stop="20261216230000 +0800" channel="tv5-ph">
-    <title lang="en">Vibe Nights</title>
-    <desc lang="en">Vibe Nights on TV5</desc>
-    <category lang="en">General</category>
-    <episode-num system="clickthecity">117902</episode-num>
-  </programme>
-  <programme start="20261216230000 +0800" stop="20261217000000 +0800" channel="tv5-ph">
+  <programme start="20261217224500 +0800" stop="20261218000000 +0800" channel="tv5-ph">
     <title lang="en">Mga Nagbabagang Bulaklak</title>
     <desc lang="en">Mga Nagbabagang Bulaklak on TV5</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">118679</episode-num>
   </programme>
-  <programme start="20261217000000 +0800" stop="20261217043000 +0800" channel="tv5-ph">
+  <programme start="20261218000000 +0800" stop="20261218043000 +0800" channel="tv5-ph">
     <title lang="en">Oras Ng Himala</title>
     <desc lang="en">Oras Ng Himala on TV5</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">14508</episode-num>
   </programme>
-  <programme start="20261217043000 +0800" stop="20261217053000 +0800" channel="tv5-ph">
+  <programme start="20261218043000 +0800" stop="20261218053000 +0800" channel="tv5-ph">
     <title lang="en">Mga Kwentong MX3</title>
     <desc lang="en">Mga Kwentong MX3 on TV5</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">117831</episode-num>
   </programme>
-  <programme start="20261216151500 +0800" stop="20261216160000 +0800" channel="a2z-ph">
+  <programme start="20261217060000 +0800" stop="20261217070000 +0800" channel="a2z-ph">
+    <title lang="en">Bro. Eddie Villanueva Classics</title>
+    <desc lang="en">Bro. Eddie Villanueva Classics on A2Z</desc>
+    <category lang="en">General</category>
+    <episode-num system="clickthecity">111583</episode-num>
+  </programme>
+  <programme start="20261217070000 +0800" stop="20261217080000 +0800" channel="a2z-ph">
+    <title lang="en">A2Z School Anywhere</title>
+    <desc lang="en">A2Z School Anywhere on A2Z</desc>
+    <category lang="en">General</category>
+    <episode-num system="clickthecity">111584</episode-num>
+  </programme>
+  <programme start="20261217080000 +0800" stop="20261217083000 +0800" channel="a2z-ph">
+    <title lang="en">Superbook S5</title>
+    <desc lang="en">Superbook S5 on A2Z</desc>
+    <category lang="en">General</category>
+    <episode-num system="clickthecity">118207</episode-num>
+  </programme>
+  <programme start="20261217083000 +0800" stop="20261217093000 +0800" channel="a2z-ph">
+    <title lang="en">Magandang Buhay</title>
+    <desc lang="en">Magandang Buhay on A2Z</desc>
+    <category lang="en">General</category>
+    <episode-num system="clickthecity">97290</episode-num>
+  </programme>
+  <programme start="20261217093000 +0800" stop="20261217100000 +0800" channel="a2z-ph">
+    <title lang="en">Oh My Gan!</title>
+    <desc lang="en">Oh My Gan! on A2Z</desc>
+    <category lang="en">General</category>
+    <episode-num system="clickthecity">118488</episode-num>
+  </programme>
+  <programme start="20261217100000 +0800" stop="20261217120000 +0800" channel="a2z-ph">
+    <title lang="en">Blockbuster Sa Umaga</title>
+    <desc lang="en">Blockbuster Sa Umaga on A2Z</desc>
+    <category lang="en">General</category>
+    <episode-num system="clickthecity">118489</episode-num>
+  </programme>
+  <programme start="20261217120000 +0800" stop="20261217143000 +0800" channel="a2z-ph">
+    <title lang="en">It's Showtime</title>
+    <desc lang="en">It's Showtime on A2Z</desc>
+    <category lang="en">General</category>
+    <episode-num system="clickthecity">59757</episode-num>
+  </programme>
+  <programme start="20261217143000 +0800" stop="20261217151500 +0800" channel="a2z-ph">
+    <title lang="en">Mommy Guard</title>
+    <desc lang="en">Mommy Guard on A2Z</desc>
+    <category lang="en">General</category>
+    <episode-num system="clickthecity">118680</episode-num>
+  </programme>
+  <programme start="20261217151500 +0800" stop="20261217160000 +0800" channel="a2z-ph">
     <title lang="en">What Lies Beneath</title>
     <desc lang="en">What Lies Beneath on A2Z</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">118000</episode-num>
   </programme>
-  <programme start="20261216160000 +0800" stop="20261216173000 +0800" channel="a2z-ph">
+  <programme start="20261217160000 +0800" stop="20261217173000 +0800" channel="a2z-ph">
     <title lang="en">Afternoon Zinema</title>
     <desc lang="en">Afternoon Zinema on A2Z</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">111587</episode-num>
   </programme>
-  <programme start="20261216173000 +0800" stop="20261216174500 +0800" channel="a2z-ph">
+  <programme start="20261217173000 +0800" stop="20261217174500 +0800" channel="a2z-ph">
     <title lang="en">TV Patrol Express</title>
     <desc lang="en">TV Patrol Express on A2Z</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">117155</episode-num>
   </programme>
-  <programme start="20261216174500 +0800" stop="20261216183000 +0800" channel="a2z-ph">
+  <programme start="20261217174500 +0800" stop="20261217183000 +0800" channel="a2z-ph">
     <title lang="en">Minute To Win It</title>
     <desc lang="en">Minute To Win It on A2Z</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">65306</episode-num>
   </programme>
-  <programme start="20261216183000 +0800" stop="20261216200000 +0800" channel="a2z-ph">
+  <programme start="20261217183000 +0800" stop="20261217200000 +0800" channel="a2z-ph">
     <title lang="en">TV Patrol</title>
     <desc lang="en">TV Patrol on A2Z</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">32</episode-num>
   </programme>
-  <programme start="20261216200000 +0800" stop="20261216204500 +0800" channel="a2z-ph">
+  <programme start="20261217200000 +0800" stop="20261217204500 +0800" channel="a2z-ph">
     <title lang="en">Sigabo</title>
     <desc lang="en">Sigabo on A2Z</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">118475</episode-num>
   </programme>
-  <programme start="20261216204500 +0800" stop="20261216213000 +0800" channel="a2z-ph">
+  <programme start="20261217204500 +0800" stop="20261217213000 +0800" channel="a2z-ph">
     <title lang="en">The Loyalty Game: Level Up</title>
     <desc lang="en">The Loyalty Game: Level Up on A2Z</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">116857</episode-num>
   </programme>
-  <programme start="20261216213000 +0800" stop="20261216221500 +0800" channel="a2z-ph">
+  <programme start="20261217213000 +0800" stop="20261217221500 +0800" channel="a2z-ph">
     <title lang="en">Love at First Spike</title>
     <desc lang="en">Love at First Spike on A2Z</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">118720</episode-num>
   </programme>
-  <programme start="20261216221500 +0800" stop="20261216224500 +0800" channel="a2z-ph">
+  <programme start="20261217221500 +0800" stop="20261217224500 +0800" channel="a2z-ph">
     <title lang="en">Breeze By The Sea</title>
     <desc lang="en">Breeze By The Sea on A2Z</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">118712</episode-num>
   </programme>
-  <programme start="20261216224500 +0800" stop="20261216231500 +0800" channel="a2z-ph">
+  <programme start="20261217224500 +0800" stop="20261217231500 +0800" channel="a2z-ph">
     <title lang="en">Balitang A2Z</title>
     <desc lang="en">Balitang A2Z on A2Z</desc>
     <category lang="en">General</category>
     <episode-num system="clickthecity">113817</episode-num>
   </programme>
-  <programme start="20261216231500 +0800" stop="20261217001500 +0800" channel="a2z-ph">
+  <programme start="20261217231500 +0800" stop="20261218001500 +0800" channel="a2z-ph">
     <title lang="en">Bro. Eddie Villanueva Classics</title>
     <desc lang="en">Bro. Eddie Villanueva Classics on A2Z</desc>
     <category lang="en">General</category>
